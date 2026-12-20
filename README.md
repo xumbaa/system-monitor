@@ -8,7 +8,7 @@ such as CPU usage, RAM usage, disk usage, operating system, uptime, processes, a
 
 ## Version
 
-v0.1 - Initial version
+v0.2 - version
 
 ## Author
 
