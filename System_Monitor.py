@@ -3,7 +3,7 @@ import psutil
 import os
 import platform
 import socket
-
+ 
 while True:
     # PC system monitoring
     cpu_pc = psutil.cpu_percent(interval=0.5)
